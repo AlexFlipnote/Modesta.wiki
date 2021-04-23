@@ -12,7 +12,7 @@ Modesta has a few CSS files that gets included.
 - `markdown.css` Only includes the markdown theme(s)
 
 ## Themes
-This framework comes with two different themes. **One of them** has to be defined inside <body>. Not using the theme class will result in weird behaviour with the elements provided by Modesta.
+This framework comes with two different themes. **One of them** has to be defined inside `<body>`. Not using the theme class will result in weird behaviour with the elements provided by Modesta.
 ```html
 <body class="dark-theme">
    <!-- Nice content inside here -->
@@ -26,7 +26,7 @@ This framework comes with two different themes. **One of them** has to be define
 ```
 
 ## HTML <head>
-Personally I use these HTML elements inside <head> to get best result, you can tweak it to however you desire too, should work with everything.
+Personally I use these HTML elements inside `<head>` to get best result, you can tweak it to however you desire too, should work with everything.
 ```html
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no"/>
