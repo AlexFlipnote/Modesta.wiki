@@ -21,3 +21,5 @@ Classes that will give an element a spesific style, can be combined with multipl
 - `monospace` Change something's font to Monospace
 - `times-new-roman` Change something's font to Times New Roman
 - `github` Change something's font to GitHub's markdown fonts
+
+Source: https://github.com/AlexFlipnote/Modesta/blob/master/scss/components/_forceStyle.scss
